@@ -14,8 +14,6 @@ let currentSearch = "";
 let allFoods = [];
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
-// FOOD PRICES
-
 const foodPrices = {
   "Chicken Handi": 6500,
   "Chicken Curry": 5500,
@@ -30,8 +28,6 @@ const foodPrices = {
 function getPrice(food) {
   return foodPrices[food.strMeal] || 5000;
 }
-
-// DISPLAY FOODS
 
 function displayFoods(foods) {
   foodContainer.innerHTML = "";
@@ -98,8 +94,6 @@ function displayFoods(foods) {
   viewAllBtn.style.display = foods.length > 6 ? "block" : "none";
 }
 
-// GET FOODS
-
 function getFoods(category) {
   let url;
 
@@ -122,8 +116,6 @@ function getFoods(category) {
       displayFoods(data.meals);
     });
 }
-
-// CATEGORY BUTTONS
 
 categoryButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -149,8 +141,6 @@ categoryButtons.forEach((button) => {
   });
 });
 
-// VIEW ALL / SHOW LESS
-
 viewAllBtn.addEventListener("click", () => {
   showAll = !showAll;
 
@@ -164,8 +154,6 @@ viewAllBtn.addEventListener("click", () => {
     getFoods(currentCategory);
   }
 });
-
-// SEARCH
 
 function searchFoods(value) {
   foodContainer.innerHTML = `
@@ -212,8 +200,6 @@ searchInput.addEventListener("input", () => {
   searchFoods(value);
 });
 
-// ADD TO CART
-
 foodContainer.addEventListener("click", (event) => {
   const button = event.target.closest(".add-btn");
 
@@ -253,7 +239,6 @@ foodContainer.addEventListener("click", (event) => {
   alert("Food has been added to cart!");
 });
 
-// UPDATE CART COUNT
 
 function updateCart() {
   let totalItems = 0;
@@ -333,8 +318,6 @@ function updateCart() {
 
   localStorage.setItem("cart", JSON.stringify(cart));
 }
-
-// START
 
 getFoods("all");
 

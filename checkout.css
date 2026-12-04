@@ -10,7 +10,7 @@ body {
   color: #222;
 }
 
-/* NAVBAR */
+
 .navbar {
     width: 90%;
     max-width: 1200px;
@@ -47,7 +47,6 @@ body {
   margin-right: 7px;
 }
 
-/* CHECKOUT */
 
 .checkout-container {
   width: 86%;
@@ -65,7 +64,6 @@ body {
   margin-bottom: 35px;
 }
 
-/* CONTENT */
 
 .checkout-content {
   display: grid;
@@ -73,7 +71,6 @@ body {
   gap: 30px;
 }
 
-/* BOTH BOXES */
 
 .customer-details,
 .order-summary {
@@ -89,7 +86,7 @@ body {
   font-size: 22px;
 }
 
-/* FORM */
+
 
 .customer-details label {
   display: block;
@@ -119,8 +116,6 @@ body {
   resize: none;
 }
 
-/* PLACE ORDER */
-
 #placeOrderBtn {
   width: 100%;
   padding: 15px;
@@ -137,7 +132,6 @@ body {
   background: #e87800;
 }
 
-/* ORDER ITEMS */
 
 .checkout-item {
   display: flex;
@@ -164,7 +158,6 @@ body {
   font-size: 14px;
 }
 
-/* TOTAL */
 
 .checkout-total {
   display: flex;
@@ -180,7 +173,6 @@ body {
   color: #ff8a00;
 }
 
-/* MOBILE */
 
 @media (max-width: 800px) {
   .navbar {

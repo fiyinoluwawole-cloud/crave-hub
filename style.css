@@ -98,9 +98,6 @@ body {
 }
 
 
-/* =========================
-   FIXED NAVBAR
-========================= */
 
 .navbar {
     width: 100%;
@@ -145,13 +142,11 @@ body {
     transition: color 0.3s ease;
 }
 
-/* Selected link stays orange */
 
 .nav-links a.active {
     color: #ff8a00;
 }
 
-/* Hover colour */
 
 .nav-links a:hover {
     color: #ff8a00;
@@ -172,9 +167,6 @@ body {
 }
 
 
-/* =========================
-   FEATURES SECTION
-========================= */
 
 .features {
     width: 90%;
@@ -213,9 +205,6 @@ body {
 }
 
 
-/* =========================
-   ABOUT SECTION
-========================= */
 
 .about-section {
     padding: 100px 8%;
@@ -277,9 +266,6 @@ body {
 }
 
 
-/* =========================
-   ABOUT HIGHLIGHT CARDS
-========================= */
 
 .about-highlights {
     display: flex;
@@ -319,7 +305,6 @@ body {
     flex-shrink: 0;
 }
 
-/* Professional Font Awesome icons */
 
 .highlight-icon {
     width: 65px;
@@ -355,27 +340,17 @@ body {
 }
 
 
-/* =========================
-   HOW IT WORKS SECTION
-========================= */
 
 #how-it-works {
     scroll-margin-top: 90px;
 }
 
 
-/* =========================
-   SECTION SCROLL POSITION
-========================= */
-
 #home {
     scroll-margin-top: 90px;
 }
 
 
-/* =========================
-   TABLET RESPONSIVENESS
-========================= */
 
 @media (max-width: 800px) {
 
@@ -391,9 +366,6 @@ body {
 }
 
 
-/* =========================
-   MOBILE RESPONSIVENESS
-========================= */
 
 @media (max-width: 768px) {
 
@@ -444,9 +416,6 @@ body {
 }
 
 
-/* =========================
-   SMALL MOBILE SCREENS
-========================= */
 
 @media (max-width: 480px) {
 

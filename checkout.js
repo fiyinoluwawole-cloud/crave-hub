@@ -69,7 +69,6 @@ placeOrderBtn.addEventListener("click", () => {
   const phone = customerPhone.value.trim();
   const address = customerAddress.value.trim();
 
-  // CLEAR OLD ERRORS
 
   nameError.textContent = "";
   phoneError.textContent = "";
@@ -81,8 +80,6 @@ placeOrderBtn.addEventListener("click", () => {
 
   let valid = true;
 
-  // NAME
-
   if (name === "") {
     nameError.textContent = "Please enter your full name.";
 
@@ -90,8 +87,6 @@ placeOrderBtn.addEventListener("click", () => {
 
     valid = false;
   }
-
-  // PHONE
 
   if (phone === "") {
     phoneError.textContent = "Please enter your phone number.";
@@ -107,8 +102,6 @@ placeOrderBtn.addEventListener("click", () => {
     valid = false;
   }
 
-  // ADDRESS
-
   if (address === "") {
     addressError.textContent = "Please enter your delivery address.";
 
@@ -122,8 +115,6 @@ placeOrderBtn.addEventListener("click", () => {
 
     valid = false;
   }
-
-  // STOP IF INVALID
 
   if (!valid) {
     return;

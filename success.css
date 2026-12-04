@@ -11,7 +11,6 @@ body {
 }
 
 
-/* NAVBAR */
 
 .navbar {
     height: 75px;
@@ -48,7 +47,6 @@ body {
 }
 
 
-/* SUCCESS */
 
 .success-container {
     min-height: 100vh;
@@ -76,7 +74,6 @@ body {
 }
 
 
-/* ICON */
 
 .success-icon {
     width: 70px;
@@ -108,7 +105,6 @@ body {
 }
 
 
-/* TOTAL */
 
 .success-total {
     margin: 30px 0;
@@ -127,8 +123,6 @@ body {
     color: #ff8a00;
 }
 
-
-/* BUTTON */
 
 .menu-btn {
     display: block;
@@ -188,7 +182,7 @@ body {
 }
 
 
-/* ORDER SUMMARY */
+
 
 .order-summary {
     margin-top: 25px;
@@ -224,7 +218,6 @@ body {
 }
 
 
-/* PRICE SUMMARY */
 
 .summary-row {
     display: flex;
@@ -251,8 +244,6 @@ body {
     color: #ff8a00;
 }
 
-
-/* MOBILE */
 
 @media (max-width: 500px) {
 
